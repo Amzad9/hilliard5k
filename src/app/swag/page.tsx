@@ -9,6 +9,17 @@ export const metadata: Metadata = {
   description: "See the race-day perks at the Hilliard Family Fun Run — custom race shirt, finisher medal, and finish-line food.",
 };
 
+const sponsors = [
+  {
+    name: "Fifth Third Bank",
+    image: "/new-image/image (2).png",
+  },
+  {
+    name: "The Ohio State University Wexner Medical Center",
+    image: "/new-image/image.png",
+  },
+];
+
 const swagItems = [
   {
     title: "Custom Race Shirt",
@@ -110,7 +121,7 @@ export default function SwagPage() {
             </ul>
             <div className="mt-6">
               <Link
-                href="https://www.ultrafit-usa.com/hilliard5k"
+                href="https://runsignup.com/Race/OH/Hilliard/TheWell5KAndMileFunRun"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex rounded-full border border-[#1f7f56] bg-[#1c9a64] px-8 py-3 text-sm font-black uppercase tracking-wide text-[#f7d96f] transition hover:brightness-110 sm:text-base"
@@ -142,6 +153,39 @@ export default function SwagPage() {
               </a>
               . Check back after race day to see your official time, compare notes with friends, and look ahead to the next event.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Sponsors */}
+      <section className="bg-[#1e252d] px-4 py-10 sm:px-8 sm:py-14">
+        <div className="container mx-auto">
+          <div className="rounded-[24px] border border-white/15 bg-white/5 p-6 shadow-[0_18px_44px_rgba(0,0,0,0.25)] sm:p-8">
+            <p className="text-xs font-black uppercase tracking-[0.22em] text-white/70">Community Partners</p>
+            <h2 className="mt-2 text-3xl font-black uppercase leading-none text-[#f3d27d] sm:text-4xl">
+              Event Sponsors
+            </h2>
+            <p className="mt-4 max-w-2xl text-base leading-7 text-white/90 sm:text-lg sm:leading-8">
+              Thank you to our sponsors for supporting the Hilliard Family Fun Run and helping make race day possible for our community.
+            </p>
+            <div className="mt-8 grid gap-6 sm:grid-cols-2">
+              {sponsors.map((sponsor) => (
+                <div
+                  key={sponsor.name}
+                  className="flex h-36 items-center justify-center rounded-2xl border border-white/15 bg-white p-6 shadow-[0_14px_30px_rgba(0,0,0,0.20)] sm:h-44 sm:p-8"
+                >
+                  <div className="relative h-full w-full max-w-[340px]">
+                    <Image
+                      src={sponsor.image}
+                      alt={sponsor.name}
+                      fill
+                      className="object-contain"
+                      sizes="(min-width: 640px) 45vw, 90vw"
+                    />
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

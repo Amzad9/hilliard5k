@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const faq = [
   {
     question: "How do I register?",
-    answer: "Registration is available online at www.ultrafit-usa.com/hilliard5k. Any Register Now button on the site will take you straight to the signup page.",
+    answer: "Registration is available online. Any Register Now button on the site will take you straight to the signup page.",
   },
   {
     question: "What race distances are available?",

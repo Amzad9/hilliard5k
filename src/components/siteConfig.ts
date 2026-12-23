@@ -48,3 +48,6 @@ export const siteContact = {
     },
   ],
 } as const;
+
+export const siteRegistrationUrl = "https://runsignup.com/Race/OH/Hilliard/TheWell5KAndMileFunRun";
+

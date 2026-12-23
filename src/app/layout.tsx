@@ -5,7 +5,7 @@ const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
   (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "https://www.hilliard5k.com");
 
-const siteTitle = "2026 Hilliard Family Fun Run 5K";
+const siteTitle = "2027 Hilliard Family Fun Run 5K";
 const siteDescription =
   "Celebrate race day at the Hilliard Family Fun Run — a welcoming 5K and 1-Mile event at the Hilliard Sports Complex in Hilliard, Ohio, built for runners, walkers, families, and first-timers while supporting a local non-profit.";
 

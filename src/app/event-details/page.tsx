@@ -86,7 +86,7 @@ export default function EventDetailsPage() {
                 </p>
                 <div className="mt-4">
                   <Link
-                    href="https://www.ultrafit-usa.com/hilliard5k"
+                    href="https://runsignup.com/Race/OH/Hilliard/TheWell5KAndMileFunRun"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-lg border border-[#1f7f56] bg-[#1c9a64] px-6 py-3 text-center text-lg font-black uppercase tracking-wide text-[#f7d96f] shadow-[0_10px_25px_rgba(0,0,0,0.45)] transition hover:brightness-110"
@@ -111,7 +111,7 @@ export default function EventDetailsPage() {
               <p className="flex items-center gap-2 text-sm font-black uppercase tracking-wider text-white/85">
                 <CalendarDays className="h-4 w-4" /> Date
               </p>
-              <p className="mt-2 text-lg text-white">November 1st, 9am </p>
+              <p className="mt-2 text-lg text-white">March 20th, 2027, 9am </p>
             </div>
             <div className="rounded-2xl border border-white/15 bg-white/5 p-4">
               <p className="flex items-center gap-2 text-sm font-black uppercase tracking-wider text-white/85">
@@ -129,7 +129,7 @@ export default function EventDetailsPage() {
 
           <div className="mt-7">
             <Link
-              href="https://www.ultrafit-usa.com/hilliard5k"
+              href="https://runsignup.com/Race/OH/Hilliard/TheWell5KAndMileFunRun"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-[#1f7f56] bg-[#1c9a64] px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-[#f7d96f] shadow-[0_10px_25px_rgba(0,0,0,0.45)] transition hover:brightness-110 sm:text-base"
