@@ -124,21 +124,14 @@ export default function SiteHeader({ activeLabel }: { activeLabel?: string }) {
           >
             <div className="flex flex-col items-center rounded-lg bg-black px-2.5 py-1 shadow-[0_4px_14px_rgba(0,0,0,0.35)]">
               <Image
-                src="/new-image/image (2).png"
+                src="/new-image/image (313).png"
                 alt="Fifth Third Bank"
                 width={436}
                 height={142}
-                className="h-6 w-auto object-contain xl:h-7"
+                className="h-24 w-auto object-contain"
                 priority
               />
-              <Image
-                src="/new-image/OSU-WexMedCtr-HorizK-RGBHEX.jpg"
-                alt="The Ohio State University Wexner Medical Center"
-                width={544}
-                height={78}
-                className="mt-2 w-auto object-contain xl:h-6"
-                priority
-              />
+
             </div>
 
           </div>
